@@ -1,0 +1,7 @@
+String [] days = {"Monday", "Tuesday", "Wednesday", "Thursday", "Friday"}
+
+int [][] matrix = {
+{"red", "orange", "yellow"}
+{"green", "blue", "purple"}
+{"pink", "black", "white}
+}
