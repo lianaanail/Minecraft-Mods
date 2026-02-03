@@ -1,0 +1,16 @@
+package minecraftbyexample.mbe10_item_simple;
+
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.Item;
+
+/** in this code, i changed the number of frogs to the number of snowflakes since it's winter 
+ * 
+public class ItemSimple extends Item
+{
+  static private final int MAXIMUM_NUMBER_OF_SNOWFLAKES = 6; // maximum stack size
+  public ItemSimple()
+  {
+    super(new Item.Properties().maxStackSize(MAXIMUM_NUMBER_OF_SNOWFLAKES).group(ItemGroup.MISC) // the item will appear on the Miscellaneous tab in creative
+    );
+  }
+}
